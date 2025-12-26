@@ -1,0 +1,26 @@
+## Visual Studio Temporary Files and Caches
+.vs/
+.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build Outputs
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio Setup / Testing
+TestResults/
+*.sublime-project
+*.sublime-workspace
+
+## NuGet Packages
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Windows Metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
